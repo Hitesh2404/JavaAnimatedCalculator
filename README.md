@@ -50,3 +50,40 @@ Decimal support
 Clear & reset behavior
 
 Error handling
+🏗 Project Structure
+src/
+ ├── Calculator.java
+ ├── AnimatedButton.java
+ ├── GradientPanel.java
+
+🛠 Technologies Used
+
+Java 17
+
+Swing Framework
+
+AWT
+
+Custom graphics
+
+Event-driven programming
+
+▶ How to Run
+Compile
+javac src/Calculator.java
+
+Run
+java -cp src Calculator
+
+
+If using direct path for Java 17:
+
+/Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home/bin/javac src/Calculator.java
+/Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home/bin/java -cp src Calculator
+
+📂 Clone This Repository
+git clone https://github.com/Hitesh2404/JavaAnimatedCalculator.git
+
+📜 License
+
+This project is open-source and free to use.
